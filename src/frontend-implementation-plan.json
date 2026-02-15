@@ -1,0 +1,32 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Public production deployment link readiness",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Make it easy to obtain and share the production/public deployment URL (not preview-only) and document the production deployment steps for generating a public link.",
+      "acceptanceCriteria": [
+        "A single public URL is produced that loads the live site in a normal browser session without requiring special preview tooling.",
+        "The provided link is suitable for sharing with others for testing the full storefront experience."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/DEPLOY_PUBLIC_LINK.md",
+          "operation": "create",
+          "description": "Add concise, production-focused deployment instructions that explain how to redeploy in public mode and how to obtain the final publicly shareable URL for the live site (including what URL to share and how to verify it opens in a normal browser session)."
+        },
+        {
+          "path": "frontend/src/utils/publicShareUrl.ts",
+          "operation": "create",
+          "description": "Add a small utility to derive a shareable public URL from the current browser location (e.g., origin + current path) and expose a helper for copying it to the clipboard with safe fallbacks."
+        },
+        {
+          "path": "frontend/src/components/Header.tsx",
+          "operation": "modify",
+          "description": "Add a lightweight \"Share\" action in the header navigation that copies the current shareable URL (from the new utility) to the clipboard and shows a confirmation via the existing toast system; ensure the action does not require authentication and does not change storefront behavior."
+        }
+      ]
+    }
+  ]
+}

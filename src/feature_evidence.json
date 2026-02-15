@@ -1,0 +1,26 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-redeploy-the-existing-application-in-a-production-public-mode-and-provide-a-publicly-shareable-url-that-can-be-opened-by-anyone-not-limited-to-the-preview-environment",
+      "featureTitle": "Redeploy the existing application in a production/public mode and provide a publicly shareable URL that can be opened by anyone (not limited to the preview environment).",
+      "files": [
+        "frontend/DEPLOY_PUBLIC_LINK.md",
+        "frontend/src/components/Header.tsx",
+        "frontend/src/utils/publicShareUrl.ts"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.5rem;
+        
+        /* Basketball theme - Light mode */
+        --background: 0.98 0.01 40;
+        --foreground: 0.20 0.02 30;
+        --card: 1 0 0;
+        --card-foreground: 0.20 0.02 30;
+        --popover: 1 0 0;
+        --popover-foreground: 0.20 0.02 30;
+        
+        /* Orange primary (basketball) */
+        --primary: 0.65 0.20 35;
+        --primary-foreground: 0.98 0.01 40;
+        
+        /* Charcoal secondary */
+        --secondary: 0.30 0.02 30;
+        --secondary-foreground: 0.98 0.01 40;
+        
+        --muted: 0.95 0.01 40;
+        --muted-foreground: 0.50 0.02 30;
+        --accent: 0.95 0.01 40;
+        --accent-foreground: 0.20 0.02 30;
+        
+        --destructive: 0.55 0.22 25;
+        --destructive-foreground: 0.98 0.01 40;
+        
+        --border: 0.90 0.01 40;
+        --input: 0.90 0.01 40;
+        --ring: 0.65 0.20 35;
+        
+        --chart-1: 0.65 0.20 35;
+        --chart-2: 0.30 0.02 30;
+        --chart-3: 0.50 0.15 50;
+        --chart-4: 0.70 0.18 25;
+        --chart-5: 0.40 0.10 200;
+    }
+
+    .dark {
+        /* Basketball theme - Dark mode */
+        --background: 0.18 0.02 30;
+        --foreground: 0.95 0.01 40;
+        --card: 0.22 0.02 30;
+        --card-foreground: 0.95 0.01 40;
+        --popover: 0.20 0.02 30;
+        --popover-foreground: 0.95 0.01 40;
+        
+        /* Orange primary (basketball) */
+        --primary: 0.70 0.22 35;
+        --primary-foreground: 0.18 0.02 30;
+        
+        /* Charcoal secondary */
+        --secondary: 0.28 0.02 30;
+        --secondary-foreground: 0.95 0.01 40;
+        
+        --muted: 0.25 0.02 30;
+        --muted-foreground: 0.65 0.02 40;
+        --accent: 0.30 0.02 30;
+        --accent-foreground: 0.95 0.01 40;
+        
+        --destructive: 0.60 0.24 25;
+        --destructive-foreground: 0.95 0.01 40;
+        
+        --border: 0.30 0.02 30;
+        --input: 0.28 0.02 30;
+        --ring: 0.70 0.22 35;
+        
+        --chart-1: 0.70 0.22 35;
+        --chart-2: 0.50 0.15 50;
+        --chart-3: 0.60 0.18 200;
+        --chart-4: 0.75 0.20 25;
+        --chart-5: 0.55 0.12 180;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: "rlig" 1, "calt" 1;
+    }
+}
+
+@layer utilities {
+    /* Court line accent utility */
+    .court-line {
+        @apply border-primary/20;
+    }
+}

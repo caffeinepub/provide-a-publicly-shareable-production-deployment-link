@@ -1,0 +1,23 @@
+{
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup, defining all routes for storefront and admin pages with ThemeProvider and Toaster.",
+  "frontend/src/components/Layout.tsx": "Root layout wrapper component that renders Header, main content outlet, and Footer for consistent page structure.",
+  "frontend/src/components/Header.tsx": "Sticky header with logo, navigation links (Home, Shop, Admin for admins), share button, cart icon with item count, and authentication button.",
+  "frontend/src/components/Footer.tsx": "Footer component with site info, navigation links, social media icons, and caffeine.ai attribution with heart icon.",
+  "frontend/src/components/AuthButton.tsx": "Internet Identity login/logout button with loading states and query cache clearing on logout.",
+  "frontend/src/components/ProductCard.tsx": "Reusable product card component displaying product image, name, price, and add-to-cart button with hover effects.",
+  "frontend/src/components/admin/AdminGuard.tsx": "Route guard component that checks user role and displays access denied message for non-admin users.",
+  "frontend/src/pages/HomePage.tsx": "Home page with hero section using generated banner, features grid, featured products, and call-to-action section.",
+  "frontend/src/pages/CollectionPage.tsx": "Product listing page that fetches and displays all products in a responsive grid with loading and error states.",
+  "frontend/src/pages/ProductDetailPage.tsx": "Product detail page with large image, description, stock info, quantity selector, and add-to-cart functionality.",
+  "frontend/src/pages/CartPage.tsx": "Shopping cart page displaying cart items with quantity controls, remove buttons, and order summary with checkout button.",
+  "frontend/src/pages/CheckoutPage.tsx": "Checkout page with customer info and shipping address forms, order review, and place order functionality.",
+  "frontend/src/pages/OrderConfirmationPage.tsx": "Order confirmation page displaying success message with order ID and navigation buttons.",
+  "frontend/src/pages/admin/AdminOrdersPage.tsx": "Admin orders list page showing all orders sorted by date with status badges and navigation to order details.",
+  "frontend/src/pages/admin/AdminOrderDetailPage.tsx": "Admin order detail page displaying full order info, customer details, line items, and status update functionality.",
+  "frontend/src/state/cart.ts": "Zustand store for cart state management with localStorage persistence, handling add/update/remove items and total calculation.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for all backend operations including products, orders, and user role queries with proper cache invalidation.",
+  "frontend/src/index.css": "Global styles with basketball-themed OKLCH color system (orange/charcoal/cream palette) for light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with basketball theme colors (hoop-orange, charcoal, cream, court-line) and custom design tokens.",
+  "frontend/src/utils/publicShareUrl.ts": "Utility functions to generate the current public shareable URL and copy it to clipboard with fallback support for older browsers.",
+  "frontend/DEPLOY_PUBLIC_LINK.md": "Comprehensive deployment documentation explaining how to obtain and share the public production URL, including troubleshooting and best practices."
+}

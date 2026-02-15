@@ -1,0 +1,36 @@
+{
+  "kind": "build_request",
+  "title": "Provide a publicly shareable production deployment link",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Redeploy the existing application in a production/public mode and provide a publicly shareable URL that can be opened by anyone (not limited to the preview environment).",
+      "target": "unknown",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "a public link"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A single public URL is produced that loads the live site in a normal browser session without requiring special preview tooling.",
+        "The provided link is suitable for sharing with others for testing the full storefront experience."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify files under frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, or anything under frontend/src/components/ui.",
+    "Keep the backend as a single Motoko actor in backend/main.mo; only add a migration (backend/migration.mo) if persistent state changes are required."
+  ],
+  "nonGoals": [
+    "No redesign or new product/category changes as part of generating the public link.",
+    "No new authentication providers beyond Internet Identity."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

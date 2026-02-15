@@ -1,2 +1,3 @@
-# provide-a-publicly-shareable-production-deployment-link
-Exported from Caffeine project: Provide a publicly shareable production deployment link
+## 
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

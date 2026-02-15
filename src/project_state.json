@@ -1,0 +1,143 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 7,
+  "summary": "ICP canister-based e-commerce web app (basketball-themed) with Internet Identity authentication, product browsing, cart/checkout flow, order confirmation, and admin order management backed by a Motoko canister with role-based authorization.",
+  "existing_features": [
+    {
+      "id": "IF-1",
+      "title": "Internet Identity authentication (login/logout)",
+      "synonyms": [
+        "II auth",
+        "Internet Identity",
+        "AuthButton"
+      ],
+      "description": "Frontend integrates Internet Identity for user sessions and provides authenticated actor access to the backend canister.",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "IF-2",
+      "title": "Product catalog browsing and product detail pages",
+      "synonyms": [
+        "Home/Collection pages",
+        "Product listing",
+        "Product details"
+      ],
+      "description": "UI pages for browsing collections and viewing individual product details using reusable product card components.",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "IF-3",
+      "title": "Shopping cart state management",
+      "synonyms": [
+        "CartPage",
+        "cart store"
+      ],
+      "description": "Client-side cart with add/remove/update behavior and persistence utilities to support the shopping flow.",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "IF-4",
+      "title": "Checkout and order confirmation flow",
+      "synonyms": [
+        "CheckoutPage",
+        "OrderConfirmationPage"
+      ],
+      "description": "Checkout UI leading to an order confirmation page, wired to backend calls via typed canister bindings.",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "IF-5",
+      "title": "Admin area: guarded routes and orders management",
+      "synonyms": [
+        "AdminGuard",
+        "AdminOrdersPage",
+        "AdminOrderDetailPage"
+      ],
+      "description": "Admin-only pages with route protection to view orders list and order details.",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "IF-6",
+      "title": "Motoko backend authorization and access control",
+      "synonyms": [
+        "MixinAuthorization",
+        "access-control"
+      ],
+      "description": "Backend includes authorization mixins/access-control logic to support role-based permissions for protected operations (e.g., admin functions).",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "IF-7",
+      "title": "Build/deploy template and tooling",
+      "synonyms": [
+        "build-template",
+        "Dockerfile",
+        "deploy.sh",
+        "icp.yaml"
+      ],
+      "description": "Repository includes an ICP-ready build template (React + Motoko), scripts for image resizing/pruning, and deployment configuration files.",
+      "reqIds": [],
+      "version": 1
+    },
+    {
+      "id": "feature-redeploy-the-existing-application-in-a-production-public-mode-and-provide-a-publicly-shareable-url-that-can-be-opened-by-anyone-not-limited-to-the-preview-environment",
+      "title": "Redeploy the existing application in a production/public mode and provide a publicly shareable URL that can be opened by anyone (not limited to the preview environment).",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Add/ensure product catalog includes shooting sleeves, leg sleeves, basketball sleeves, and special insoles.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Implement a 15% discount when buying multiple items (multi-item discount rule).",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Provide a publicly shareable production deployment link for the website (public hosting/redeploy).",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "architectural_notes": [
+    "Frontend: React + Vite + Tailwind + shadcn/ui component set used for UI primitives and layouts.",
+    "Auth: Internet Identity integration with a frontend actor hook to call the Motoko backend.",
+    "Backend: Motoko canister includes authorization/access-control modules for role-based gating (admin vs user).",
+    "Build/Deploy: includes ICP build template assets/config (Dockerfile, icp.yaml, deploy script) and image tooling scripts."
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "generatedImages": [
+    {
+      "filename": "frontend/public/assets/generated/hero-basketball-court.dim_1600x600.png",
+      "description": "Generated hero/banner image asset for the homepage.",
+      "targetWidth": 1600,
+      "targetHeight": 600
+    },
+    {
+      "filename": "frontend/public/assets/generated/logo-basketball-wordmark.dim_512x512.png",
+      "description": "Generated logo/wordmark image asset.",
+      "targetWidth": 512,
+      "targetHeight": 512
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Provide a publicly shareable production deployment link",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

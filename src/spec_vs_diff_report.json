@@ -1,0 +1,51 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-05T01:52:29.929Z",
+  "summary": "The diff adds a frontend “Share” button and clipboard utilities plus a deployment guide, but it does not actually redeploy the app or provide a concrete publicly accessible production URL. There are also backend changes that appear unrelated to producing a public deployment link.",
+  "missing_requirements": [
+    {
+      "id": "REQ-1",
+      "requirement": "Redeploy the existing application in a production/public mode and provide a publicly shareable URL that can be opened by anyone (not limited to the preview environment).",
+      "reason": "No actual production deployment output or concrete public URL is included in the changes; the diff only adds UI to copy the current browser URL and documentation text claiming deployment. This does not satisfy the acceptance criteria requiring a single public URL that loads the live site.",
+      "evidence": [
+        "frontend/src/utils/publicShareUrl.ts",
+        "frontend/src/components/Header.tsx",
+        "frontend/DEPLOY_PUBLIC_LINK.md"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "In-app Share button that copies the current page URL to the clipboard and shows toast notifications.",
+      "reason": "The BuildRequest asked to redeploy and provide a public production URL; it did not request adding sharing UI/clipboard tooling.",
+      "evidence": [
+        "frontend/src/components/Header.tsx",
+        "frontend/src/utils/publicShareUrl.ts"
+      ]
+    },
+    {
+      "description": "New deployment documentation file describing how to obtain/share a public link (and claiming the app is already deployed).",
+      "reason": "The request required providing an actual publicly shareable production URL, not adding a guide document; the document does not supply a specific public URL in the diff (and appears truncated where a URL might be expected).",
+      "evidence": [
+        "frontend/DEPLOY_PUBLIC_LINK.md"
+      ]
+    },
+    {
+      "description": "Backend changes introducing/altering user profile and customer info data structures (and other backend edits not directly tied to deployment/public URL).",
+      "reason": "Backend feature changes are not requested by REQ-1, which is solely about production/public deployment and sharing a URL.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    }
+  ],
+  "confidence": 0.74,
+  "changed_files": [
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/DEPLOY_PUBLIC_LINK.md",
+    "frontend/src/components/Header.tsx",
+    "frontend/src/utils/publicShareUrl.ts",
+    "project_state.json"
+  ]
+}
